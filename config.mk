@@ -1,6 +1,4 @@
-# Included by the device trees when WITH_GMS=true (microG builds).
-# CromiteWebView overrides the stock webview; it only exists once update.sh has fetched the APK.
-ifneq ($(wildcard vendor/cromite/prebuilt/arm64/SystemWebView.apk),)
+# Inherited by the device product makefiles. CromiteWebView is the Cromite webview on microG
+# (WITH_GMS=true) builds and an empty placeholder otherwise; see Android.mk.
 PRODUCT_PACKAGES += \
     CromiteWebView
-endif

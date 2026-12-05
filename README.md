@@ -6,5 +6,6 @@ Cromite's signature. It ships 64-bit and 32-bit ARM libraries.
 
 * `./update.sh` downloads the pinned release (checked by SHA-256) into `prebuilt/arm64/`.
   The APK is not committed: it is ~300 MB, over GitHub's file limit.
-* The device trees inherit `config.mk` when `WITH_GMS=true`. Without the APK the build warns and
-  keeps the stock webview.
+* The device product makefiles always inherit `config.mk`. `Android.mk` uses Cromite (replacing
+  the stock webview) only when `WITH_GMS=true`; otherwise, or without the APK, `CromiteWebView`
+  is an empty placeholder and the stock webview stays.
