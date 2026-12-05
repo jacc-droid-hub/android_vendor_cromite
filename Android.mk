@@ -20,7 +20,7 @@ LOCAL_REQUIRED_MODULES := \
         libwebviewchromium_loader \
         libwebviewchromium_plat_support
 
-LOCAL_MODULE_TARGET_ARCH := arm64
+LOCAL_MODULE_TARGET_ARCH := arm arm64
 LOCAL_SRC_FILES := prebuilt/arm64/SystemWebView.apk
 
 LOCAL_PREBUILT_JNI_LIBS_arm := \
