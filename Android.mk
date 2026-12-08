@@ -1,5 +1,5 @@
 # Cromite SystemWebView (https://github.com/uazo/cromite), replacing the stock webview.
-# The APK is not in git (GitHub's 100 MB file limit): run ./update.sh to download it.
+# The APK is not in git (GitHub's 100 MB file limit): vendorsetup.sh downloads it.
 
 LOCAL_PATH := $(call my-dir)
 
